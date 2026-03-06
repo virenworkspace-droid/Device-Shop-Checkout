@@ -10,7 +10,7 @@
       type="image/x-icon"
       sizes="96x96"
     />
-
+    <link rel="stylesheet" href="style.css">
     <title>Device Shop Checkout | devChallenges.io</title>
 
    
@@ -78,15 +78,141 @@
     Continue
      -->
 
+     <!-- main-container -->
+    <div class="main-container">
+      <!-- header -->
+<div class="container flex header">
+  <span>Checkout</span>
+  <button>3 ITEMS</button>
+</div>
+      <!-- content-box -->
+<div class="content-box">
+        <!-- first-box -->
+  <div class="first-box">
+    <div class="product">
+      <!-- product1 -->
+      <div class="product1">
+        <div class="product-img">
+          <img src="resources/Gold.png" alt="">
+        </div>
+        <div class="product-details">
+          <div class="product-name-price">
+            <span>iPhone 12 Pro</span>
+            <span>$999.00</span>
+          </div>
+          <div class="product-color">
+            <span>Golden</span>
+          </div>
+          <div class="product-quantity-close-btn">
+            <span>x1</span>
+            <span><img src="resources/close-icon.svg"></span>
+          </div>
+
+        </div>
+      </div>
+      <!-- product2 -->
+       <div class="product2">
+        <div class="product-img">
+          <img src="resources/Apple-watch.png" alt="">
+        </div>
+        <div class="product-details">
+          <div class="product-name-price">
+            <span>Apple Watch</span>
+            <span>$399.00</span>
+          </div>
+          <div class="product-color">
+            <span>Blue</span>
+          </div>
+          <div class="product-quantity-close-btn">
+            <span>x1</span>
+            <span><img src="resources/close-icon.svg"></span>
+          </div>
+
+        </div>
+      </div>
+      <!-- product3 -->
+       <div class="product3">
+        <div class="product-img">
+          <img src="resources/iMac.png" alt="">
+        </div>
+        <div class="product-details">
+          <div class="product-name-price">
+            <span>iMac</span>
+            <span>$1199.00</span>
+          </div>
+          <div class="product-color">
+            <span>Green</span>
+          </div>
+          <div class="product-quantity-close-btn">
+            <span>x1</span>
+            <span><img src="resources/close-icon.svg"></span>
+          </div>
+
+        </div>
+      </div>
+    </div>
+    <!-- horizontal-line -->
+    <hr>
+    <div class="coupon-and-price">
+      <div class="coupon">
+        <input type="text" placeholder="Enter coupon code">
+        <button>Apply Coupon</button>
+      </div>
+      <div class="price">
+        <div class="sub-total">
+          <span>Sub total</span>
+          <span>$2597.00</span>
+        </div>
+        <div class="tax">
+           <span>Tax</span>
+          <span>$623.28</span>
+        </div>
+        <div class="total">
+          <span>Total</span>
+          <span>$3220.28</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- second-box -->
+  <div class="second-box">
+    <span>Contact Information</span>
+    <!-- form -->
+    <form>
+      <label for="firstLastName">First & Last name</label>
+      <input id="firstLastName" type="text" placeholder="Enter first & last name">
+      <label for="emailAddress">Email Address</label>
+      <input id="emailAddress" type="email" placeholder="Enter email address">
+      <!-- contry-and-postal-code -->
+      <div class="contry-and-postal-code">
+        <!-- country -->
+        <label for="country">Select Country:</label>
+  <select name="country" id="country">
+    <option value="">Germany</option>
+    <option value="india">India</option>
+    <option value="usa">United States</option>
+    <option value="canada">Canada</option>
+    <option value="uk">United Kingdom</option>
+    <option value="australia">Australia</option>
+  </select>
+  <!-- postalCode -->
+        <label for="postalCode">Postal Code</label>
+      <input id="postalCode" type="text" placeholder="00270">
+      </div>
+      <input type="submit" >
+    </form>
+  </div>
+</div>
 
 
-     
+
 
     <div class="author-info">
       Coded by <a href="#">Your Name Here</a> | Challenge by
       <a href="https://www.devchallenges.io?ref=challenge" target="_blank"
         >devChallenges.io</a
       >.
+    </div>
     </div>
   </body>
 </html>
